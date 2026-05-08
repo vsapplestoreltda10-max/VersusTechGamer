@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versus Tech Gamer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(12px);
+background:rgba(0,0,0,.6);
+border-bottom:1px solid rgba(255,255,255,.08);
+z-index:999;
+}
+
+.logo{
+font-size:34px;
+font-weight:800;
+color:#ae52ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+background:radial-gradient(circle at top,#822bff 0%,#050505 60%);
+}
+
+.hero h1{
+font-size:72px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+opacity:.85;
+max-width:700px;
+margin-bottom:35px;
+}
+
+.btn{
+padding:16px 30px;
+border:none;
+border-radius:15px;
+background:#9e3cff;
+color:white;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+}
+
+.section-title{
+font-size:50px;
+text-align:center;
+font-weight:800;
+padding:80px 20px 20px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 30px rgba(174,82,255,.35);
+}
+
+.card h3{
+font-size:30px;
+margin-bottom:15px;
+}
+
+.entrada{
+font-size:19px;
+color:#c589ff;
+margin-bottom:10px;
+font-weight:700;
+}
+
+.parcelas{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.card button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:14px;
+background:#25D366;
+color:white;
+font-weight:700;
+font-size:16px;
+cursor:pointer;
+}
+
+.simulador{
+padding:80px 20px;
+background:#0d0d0d;
+}
+
+.box{
+max-width:650px;
+margin:auto;
+background:#151515;
+padding:35px;
+border-radius:30px;
+}
+
+.box select,
+.box input{
+width:100%;
+padding:16px;
+margin-top:15px;
+border:none;
+border-radius:14px;
+background:#222;
+color:white;
+font-size:17px;
+}
+
+.box button{
+width:100%;
+padding:16px;
+margin-top:18px;
+border:none;
+border-radius:14px;
+background:#9e3cff;
+color:white;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+}
+
+.resultado{
+margin-top:25px;
+font-size:30px;
+font-weight:800;
+text-align:center;
+color:#c589ff;
+}
+
+footer{
+padding:45px;
+text-align:center;
+opacity:.7;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:46px;
+}
+
+.section-title{
+font-size:38px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Versus Tech Gamer</div>
+</header>
+
+<section class="hero">
+
+<h1>Versus Tech Gamer</h1>
+
+<p>
+Catálogo premium de iPhones, PlayStation e Xbox parcelados no boleto.
+</p>
+
+<a href="#catalogo">
+<button class="btn">Ver Catálogo</button>
+</a>
+
+</section>
+
+<h2 class="section-title" id="catalogo">Todos os Produtos</h2>
+
+<section class="products">
+
+
+    <div class="card">
+        <h3>iPhone 14</h3>
+        <div class="entrada">Entrada: R$ 250</div>
+        <div class="parcelas">16x de R$ 210</div>
+        <button onclick="comprar('iPhone 14')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 14 Pro</h3>
+        <div class="entrada">Entrada: R$ 375</div>
+        <div class="parcelas">16x de R$ 250</div>
+        <button onclick="comprar('iPhone 14 Pro')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 14 Pro Max</h3>
+        <div class="entrada">Entrada: R$ 400</div>
+        <div class="parcelas">16x de R$ 280</div>
+        <button onclick="comprar('iPhone 14 Pro Max')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 15</h3>
+        <div class="entrada">Entrada: R$ 250</div>
+        <div class="parcelas">16x de R$ 260</div>
+        <button onclick="comprar('iPhone 15')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 15 Plus</h3>
+        <div class="entrada">Entrada: R$ 300</div>
+        <div class="parcelas">16x de R$ 290</div>
+        <button onclick="comprar('iPhone 15 Plus')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 15 Pro</h3>
+        <div class="entrada">Entrada: R$ 400</div>
+        <div class="parcelas">16x de R$ 380</div>
+        <button onclick="comprar('iPhone 15 Pro')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 15 Pro Max</h3>
+        <div class="entrada">Entrada: R$ 500</div>
+        <div class="parcelas">16x de R$ 420</div>
+        <button onclick="comprar('iPhone 15 Pro Max')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 16</h3>
+        <div class="entrada">Entrada: R$ 500</div>
+        <div class="parcelas">16x de R$ 320</div>
+        <button onclick="comprar('iPhone 16')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 16 Pro</h3>
+        <div class="entrada">Entrada: R$ 800</div>
+        <div class="parcelas">16x de R$ 470</div>
+        <button onclick="comprar('iPhone 16 Pro')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 16 Pro Max</h3>
+        <div class="entrada">Entrada: R$ 1000</div>
+        <div class="parcelas">16x de R$ 550</div>
+        <button onclick="comprar('iPhone 16 Pro Max')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 17</h3>
+        <div class="entrada">Entrada: R$ 500</div>
+        <div class="parcelas">16x de R$ 465</div>
+        <button onclick="comprar('iPhone 17')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 17 Air</h3>
+        <div class="entrada">Entrada: R$ 700</div>
+        <div class="parcelas">16x de R$ 610</div>
+        <button onclick="comprar('iPhone 17 Air')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 17 Pro</h3>
+        <div class="entrada">Entrada: R$ 1000</div>
+        <div class="parcelas">16x de R$ 665</div>
+        <button onclick="comprar('iPhone 17 Pro')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>iPhone 17 Pro Max</h3>
+        <div class="entrada">Entrada: R$ 1350</div>
+        <div class="parcelas">16x de R$ 715</div>
+        <button onclick="comprar('iPhone 17 Pro Max')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>PlayStation 5 Slim 1TB</h3>
+        <div class="entrada">Entrada: R$ 300</div>
+        <div class="parcelas">16x de R$ 265</div>
+        <button onclick="comprar('PlayStation 5 Slim 1TB')">Comprar no WhatsApp</button>
+    </div>
+    
+    <div class="card">
+        <h3>Xbox Series X</h3>
+        <div class="entrada">Entrada: R$ 300</div>
+        <div class="parcelas">16x de R$ 265</div>
+        <button onclick="comprar('Xbox Series X')">Comprar no WhatsApp</button>
+    </div>
+    
+
+</section>
+
+<section class="simulador">
+
+<h2 class="section-title">Simulador Inteligente</h2>
+
+<div class="box">
+
+<select id="produto">
+<option value="">Escolha o aparelho</option>
+<option value="3610">iPhone 14</option>
+<option value="4375">iPhone 14 Pro</option>
+<option value="4880">iPhone 14 Pro Max</option>
+<option value="4410">iPhone 15</option>
+<option value="4940">iPhone 15 Plus</option>
+<option value="6480">iPhone 15 Pro</option>
+<option value="7220">iPhone 15 Pro Max</option>
+<option value="5620">iPhone 16</option>
+<option value="8320">iPhone 16 Pro</option>
+<option value="9800">iPhone 16 Pro Max</option>
+<option value="7940">iPhone 17</option>
+<option value="10460">iPhone 17 Air</option>
+<option value="11640">iPhone 17 Pro</option>
+<option value="12790">iPhone 17 Pro Max</option>
+<option value="4540">PlayStation 5 Slim 1TB</option>
+<option value="4540">Xbox Series X</option>
+
+</select>
+
+<input type="number" id="entrada" placeholder="Digite a entrada">
+
+<input type="number" id="parcelas" placeholder="Parcelas até 18x">
+
+<button onclick="simular()">Calcular</button>
+
+<div class="resultado" id="resultado"></div>
+
+</div>
+
+</section>
+
+<footer>
+@versustechgamer
+</footer>
+
+<script>
+
+function comprar(produto){
+const numero = '5511999999999';
+const mensagem = `Olá, tenho interesse no ${produto}`;
+window.open(`https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`);
+}
+
+function simular(){
+
+const valor = Number(document.getElementById('produto').value);
+const entrada = Number(document.getElementById('entrada').value);
+const parcelas = Number(document.getElementById('parcelas').value);
+
+if(parcelas > 18){
+document.getElementById('resultado').innerHTML =
+'Máximo permitido: 18x';
+return;
+}
+
+if(!valor || !parcelas){
+document.getElementById('resultado').innerHTML =
+'Preencha corretamente.';
+return;
+}
+
+const restante = valor - entrada;
+
+let mensal = restante / parcelas;
+
+mensal = mensal + 12.49;
+
+document.getElementById('resultado').innerHTML =
+parcelas + 'x de R$ ' + mensal.toFixed(2);
+
+}
+
+</script>
+
+</body>
+</html>
